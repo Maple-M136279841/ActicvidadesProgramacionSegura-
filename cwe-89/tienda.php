@@ -5,7 +5,7 @@ class Tienda
     static $mysqli;
     static $servidor = 'localhost';
     static $usuario = 'tienda_user';
-    static $password = 't13Nd@';
+    static $password = 'Tienda_89!2026';
     static $base_de_datos = 'tienda';
 
     public function __construct()
